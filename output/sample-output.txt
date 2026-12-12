@@ -1,0 +1,67 @@
+
+===== STUDENT RESULT MANAGEMENT SYSTEM =====
+
+1. Add Student
+2. Add Course
+3. View Students
+4. View Courses
+5. Assign Marks
+6. View Student Result
+7. Display Merit List
+0. Exit
+
+Enter your choice: 1
+
+Enter student name: Sameer
+Enter age: 20
+Enter USN: 2BL25CS054
+
+Student added successfully!
+
+Enter your choice: 2
+
+Enter course ID: CS301
+Enter course name: Java Programming
+Enter credits: 4
+
+Course added successfully!
+
+Enter your choice: 5
+
+Enter student USN: 2BL25CS054
+Enter course ID: CS301
+Enter marks: 85
+
+Marks assigned successfully!
+
+Enter your choice: 6
+
+Enter student USN: 2BL25CS054
+
+========== STUDENT RESULT ==========
+Name: Sameer
+USN: 2BL25CS054
+
+Java Programming | Marks: 85 | Grade: A+ | Grade Point: 9.0
+
+GPA: 9.00
+Result: PASS
+
+Enter your choice: 5
+
+Enter student USN: 2BL25CS054
+Enter course ID: CS301
+Enter marks: 110
+
+Error: Marks must be between 0 and 100.
+
+Enter your choice: 7
+
+========== MERIT LIST ==========
+
+Rank     USN             Name            GPA
+1        2BL25CS054         Sameer          9.00
+
+Enter your choice: 0
+
+Exiting application...
