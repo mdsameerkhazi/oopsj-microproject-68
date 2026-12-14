@@ -43,4 +43,4 @@ public class Student extends Person {
         System.out.println("USN: " + usn);
         System.out.printf("GPA: %.2f%n", gpa);
     }
-}
+} 
